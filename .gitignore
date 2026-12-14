@@ -1,0 +1,18 @@
+# служебные файлы AutoCAD и сборки
+*.bak
+*.dwl
+*.dwl2
+plot.log
+acad_export.scr
+sheets.txt
+_acad_sheet*.pdf
+subwoofer_box_new.dwg
+# устаревшая копия DWG (актуальная — subwoofer_box_SP255.dwg)
+subwoofer_box.dwg
+# черновое превью ezdxf (17 МБ); для печати — subwoofer_box_autocad.pdf
+subwoofer_box.pdf
+# прочее
+autocad_screenshot.jpg
+__pycache__/
+*.pyc
+ErrorReports/

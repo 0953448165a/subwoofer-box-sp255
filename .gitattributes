@@ -1,0 +1,4 @@
+*.dwg binary
+*.pdf binary
+*.png binary
+*.dxf -text
